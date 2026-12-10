@@ -3,30 +3,23 @@
   "id": "mysticarts",
   "version": "1.0.0",
   "name": "Mystic Arts Mod",
-  "description": "A spiritual successor to the Monk Mod.",
+  "description": "A spiritual successor to The Monk Mod. Channel your inner peace into power.",
   "authors": [
     "Tad"
   ],
-  "contact": {
-    "supported_urls": []
-  },
-  "license": "MIT",
-  "icon": "assets/mysticarts/icon.png",
+  "license": "All rights reserved",
   "environment": "*",
   "entrypoints": {
     "main": [
       "net.mysticarts.MysticArtsMod"
     ],
     "client": [
-      "net.mysticarts.client.MysticArtsClient"
+      "net.mysticarts.MysticArtsClient"
     ]
   },
-  "mixins": [
-    "mysticarts.mixins.json"
-  ],
   "depends": {
-    "minecraft": "~1.20.1",
     "fabricloader": ">=0.15.11",
-    "fabric-api": ">=0.92.2"
+    "minecraft": "1.20.1",
+    "fabric-api": "*"
   }
 }
